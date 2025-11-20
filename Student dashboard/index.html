@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Dashboard</title>
+
+    <!-- Google Fonts (Poppins) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material Symbols (Icons) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+      rel="stylesheet"
+    />
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-wrapper">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-inner">
+          <!-- Logo -->
+          <div class="logo">
+            <img src="./Images/Frame 1618872012.svg" alt="Logo" class="logo-icon" />
+            <span class="logo-text">Klay.io</span>
+          </div>
+
+          <!-- Menu -->
+          <nav class="menu">
+            <!-- Home -->
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> home </span>
+              <p>Home</p>
+              <span class="material-symbols-outlined expand-icon"> expand_less </span>
+            </a>
+
+            <!-- Submenu Items (Admin, Students - Active) -->
+            <div class="submenu active-group">
+              <a href="#" class="sub-item">Admin</a>
+              <a href="#" class="sub-item active">Students</a>
+              <a href="#" class="sub-item">Teachers</a>
+            </div>
+
+            <!-- Teachers (Collapsed) -->
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> diversity_3 </span>
+              <p>Teachers</p>
+              <span class="material-symbols-outlined expand-icon"> expand_more </span>
+            </a>
+
+            <!-- Other Menu Items -->
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> library_books </span>
+              <p>Library</p>
+            </a>
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> account_circle </span>
+              <p>Account</p>
+              <span class="material-symbols-outlined expand-icon"> expand_more </span>
+            </a>
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> school </span>
+              <p>Class</p>
+            </a>
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> book </span>
+              <p>Subject</p>
+            </a>
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> calendar_month </span>
+              <p>Routine</p>
+            </a>
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> groups </span>
+              <p>Attendance</p>
+            </a>
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> receipt_long </span>
+              <p>Exam</p>
+              <span class="material-symbols-outlined expand-icon"> expand_more </span>
+            </a>
+            <a href="#" class="menu-item">
+              <span class="material-symbols-outlined"> notifications </span>
+              <p>Notice</p>
+            </a>
+            
+          </nav>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar">
+          <div class="search-bar">
+            <input type="text" placeholder="What do you want to find?" />
+            <span class="material-symbols-outlined search-icon"> search </span>
+          </div>
+
+          <div class="user-actions">
+            <span class="material-symbols-outlined icon-btn"> sms </span>
+            <span class="material-symbols-outlined icon-btn notification-icon"> notifications </span>
+            <div class="profile-info">
+              <img
+                src="https://placehold.co/36x36/8a48d8/ffffff?text=PL"
+                alt="Profile"
+                class="profile-avatar"
+              />
+              <div class="profile-text">
+                <p class="user-name">Kelechi Papito</p>
+                <p class="user-role">Admin</p>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Page Title -->
+        <h1 class="page-title">Student</h1>
+
+        <!-- Content Grid -->
+        <section class="content-grid">
+          <!-- Left Column (Profile Card, Stats, Table) -->
+          <div class="left-column">
+            <!-- 1. Student Profile Card (Gradient) -->
+            <div class="card profile-card">
+              <img
+                src="https://placehold.co/60x60/ffffff/8a48d8?text=JR"
+                alt="Jessia Rose"
+                class="profile-photo"
+              />
+              <div class="profile-details">
+                <h2 class="student-name">Jessia Rose</h2>
+                <p class="student-status">
+                  <span class="material-symbols-outlined location-icon"> location_on </span>
+                  Australia. Student
+                </p>
+                <p class="student-bio">
+                  Aliquam erat volutpat. Curabitur egetne netis massa sedac
+                  lectiquien...
+                  <span class="bio-more">More</span>
+                </p>
+              </div>
+              <button class="view-profile-btn">View Full Profile</button>
+            </div>
+
+            <!-- 2. Stats Row (Notification, Events, Attendance) -->
+            <div class="stats-row">
+              <div class="card stat-card">
+                <span class="material-symbols-outlined icon-bg-blue"> calendar_today </span>
+                <p class="stat-metric">12</p>
+                <p class="stat-time">This Month</p>
+                <h3 class="stat-title">Notification</h3>
+                <p class="stat-description">Your school activities are stored in. Please check it.</p>
+              </div>
+
+              <div class="card stat-card">
+                <span class="material-symbols-outlined icon-bg-green"> event </span>
+                <p class="stat-metric">16</p>
+                <p class="stat-time">Arranged</p>
+                <h3 class="stat-title">Events</h3>
+                <p class="stat-description">Your school is arranged many events.</p>
+              </div>
+
+              <div class="card stat-card">
+                <span class="material-symbols-outlined icon-bg-purple"> trending_up </span>
+                <p class="stat-metric">95%</p>
+                <p class="stat-time">Monthly</p>
+                <h3 class="stat-title">Attendance</h3>
+                <p class="stat-description">Here is your attendance ratio in this month.</p>
+              </div>
+            </div>
+
+            <!-- 3. Exam Results Table -->
+            <div class="exam-results-container">
+              <div class="section-header">
+                <h2>All Exam Results</h2>
+                <div class="search-small">
+                  <input type="text" placeholder="Search by name or roll" />
+                  <span class="material-symbols-outlined"> search </span>
+                </div>
+              </div>
+
+              <!-- Table Replacement with DIVs and Flexbox -->
+              <div class="table-responsive">
+                <div class="exam-table-flex">
+                  <!-- Table Header (The 'Thead' equivalent) -->
+                  <div class="table-header">
+                    <div class="header-cell checkbox-cell"></div>
+                    <div class="header-cell">Exam Name</div>
+                    <div class="header-cell">Student ID</div>
+                    <div class="header-cell">Class</div>
+                    <div class="header-cell">Subject</div>
+                    <div class="header-cell">Grade</div>
+                    <div class="header-cell">Date</div>
+                    <div class="header-cell action-cell">Action</div>
+                  </div>
+
+                  <!-- Table Body (The 'Tbody' equivalent) -->
+                  <div class="table-body">
+                    <!-- Row 1 -->
+                    <div class="table-row">
+                      <div class="data-cell checkbox-cell"><input type="checkbox" /></div>
+                      <div class="data-cell exam-name">Class Test</div>
+                      <div class="data-cell">PRE43178</div>
+                      <div class="data-cell">9-10</div>
+                      <div class="data-cell">English</div>
+                      <div class="data-cell grade-a-plus">A+</div>
+                      <div class="data-cell">22/2/19</div>
+                      <div class="data-cell action-cell">
+                        <span class="material-symbols-outlined action-icon"> delete </span>
+                        <span class="material-symbols-outlined action-icon"> edit </span>
+                      </div>
+                    </div>
+                    <!-- Row 2 -->
+                    <div class="table-row">
+                      <div class="data-cell checkbox-cell"><input type="checkbox" /></div>
+                      <div class="data-cell exam-name">Class Test</div>
+                      <div class="data-cell">PRE43178</div>
+                      <div class="data-cell">9-10</div>
+                      <div class="data-cell">Chemistry</div>
+                      <div class="data-cell grade-a-plus">A+</div>
+                      <div class="data-cell">22/2/19</div>
+                      <div class="data-cell action-cell">
+                        <span class="material-symbols-outlined action-icon"> delete </span>
+                        <span class="material-symbols-outlined action-icon"> edit </span>
+                      </div>
+                    </div>
+                    <!-- Row 3 -->
+                    <div class="table-row">
+                      <div class="data-cell checkbox-cell"><input type="checkbox" /></div>
+                      <div class="data-cell exam-name">Class Test</div>
+                      <div class="data-cell">PRE43178</div>
+                      <div class="data-cell">9-10</div>
+                      <div class="data-cell">Biology</div>
+                      <div class="data-cell">A+</div>
+                      <div class="data-cell">22/2/19</div>
+                      <div class="data-cell action-cell">
+                        <span class="material-symbols-outlined action-icon"> delete </span>
+                        <span class="material-symbols-outlined action-icon"> edit </span>
+                      </div>
+                    </div>
+                    <!-- Row 4 -->
+                    <div class="table-row">
+                      <div class="data-cell checkbox-cell"><input type="checkbox" checked /></div>
+                      <div class="data-cell exam-name">Fast Semester</div>
+                      <div class="data-cell">PRE43178</div>
+                      <div class="data-cell">9-10</div>
+                      <div class="data-cell">English</div>
+                      <div class="data-cell">A+</div>
+                      <div class="data-cell">22/2/19</div>
+                      <div class="data-cell action-cell">
+                        <span class="material-symbols-outlined action-icon"> delete </span>
+                        <span class="material-symbols-outlined action-icon"> edit </span>
+                      </div>
+                    </div>
+                    <!-- Row 5 -->
+                    <div class="table-row">
+                      <div class="data-cell checkbox-cell"><input type="checkbox" checked /></div>
+                      <div class="data-cell exam-name">Fast Semester</div>
+                      <div class="data-cell">PRE43178</div>
+                      <div class="data-cell">9-10</div>
+                      <div class="data-cell">Physics</div>
+                      <div class="data-cell">A+</div>
+                      <div class="data-cell">22/2/19</div>
+                      <div class="data-cell action-cell">
+                        <span class="material-symbols-outlined action-icon"> delete </span>
+                        <span class="material-symbols-outlined action-icon"> edit </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
